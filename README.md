@@ -18,11 +18,14 @@ Light utility for the game Quack Hunters on Steam.
 
 ## Installation
 1. Download the latest `.zip` release from the official BepInEx GIT repo at https://github.com/bepinex/bepinex. 
-2. Extract the BepInEx folder and place in your Quack Hunters game directory at C:\Program Files (x86)\Steam\steamapps\common\QuackHuntersDemo\HERE.
-3. Download the latest QuackSpawner.dll and you.quackhunters.spawner.cfg from itsWiggity's GIT.
-4. Place the QuackSpawner.dll into the plugins folder inside the BepInEx folder previously installed.
-5. Place the you.quackhunters.spawner.cfg into the config folder inside the BepInEx folder previously installed.
-6. Launch the game.
+2. Navigate to game install path. In Steam library right click the game, hover over manage, then click browse local files.  
+3. Drag all files from the GIT release into the games install path.
+4. Run Quack Hunters. At the main screen quit. This populates folders needed to proceed.
+5. Download the latest QuackSpawner.dll and you.quackhunters.spawner.cfg from itsWiggity's GIT.
+6. Place the QuackSpawner.dll into the plugins folder inside the BepInEx folder previously installed.
+7. Run Quack Hunters to populate the rest of the folders needed for BepInEx.
+8. Place the you.quackhunters.spawner.cfg into the config folder inside the BepInEx folder previously installed.
+9. Launch the game.
 
 ## Credits & Permissions
 * **Author:** itsWiggity
